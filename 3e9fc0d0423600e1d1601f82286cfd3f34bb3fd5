@@ -1,0 +1,36 @@
+Dockerfile
+  d6d27fb80d5ae07b 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.8",
+  "base_commit_sha": "3e9fc0d0423600e1d1601f82286cfd3f34bb3fd5",
+  "prompts": {
+    "502c4ea7fd2bd626": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "891708d2-7409-4725-b590-d277ab0ee0e0",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Zhiqiang ZHOU <im@strrl.dev>",
+      "messages": [],
+      "total_additions": 9,
+      "total_deletions": 0,
+      "accepted_lines": 6,
+      "overriden_lines": 0
+    },
+    "d6d27fb80d5ae07b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9665de7a-e17e-4bd3-9856-c9c21dabf1fd",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Zhiqiang ZHOU <im@strrl.dev>",
+      "messages": [],
+      "total_additions": 2,
+      "total_deletions": 3,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    }
+  }
+}
